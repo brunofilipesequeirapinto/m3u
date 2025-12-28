@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RTPxx1" tvg-name="RTP ①" tvg-logo="http://top-logos.xyz/pt/1rtp.png" group-title="PORTUGAL",RTP ①
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC02g1kcHpCmdo9cJNeMarZg/ts
+#EXTINF:-1 tvg-id="RTPxx1" tvg-name="RTP ① ᴴᴰ" tvg-logo="http://top-logos.xyz/pt/1rtp.png" group-title="PORTUGAL",RTP ① ᴴᴰ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC59qKLsHuhFKwVm-s3HoWGM/ts
+#EXTINF:-1 tvg-id="rtp1.pt" tvg-name="RTP ① ᶠʰᵈ" tvg-logo="http://top-logos.xyz/pt/1rtp.png" group-title="PORTUGAL",RTP ① ᶠʰᵈ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC4OjZ-TDWK6P4pY_5Cw9QPg/ts
+#EXTINF:-1 tvg-id="rtp2.pt" tvg-name="RTP ②" tvg-logo="http://top-logos.xyz/pt/2rtp.png" group-title="PORTUGAL",RTP ②
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC8d0BbbPBDO1XoOS5g7euM8/ts
+#EXTINF:-1 tvg-id="rtp2.pt" tvg-name="RTP ② ᴴᴰ" tvg-logo="http://top-logos.xyz/pt/2rtp.png" group-title="PORTUGAL",RTP ② ᴴᴰ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC5bzDomb_O4TILTWK6isOYc/ts
+#EXTINF:-1 tvg-id="SIC" tvg-name="SIC" tvg-logo="http://top-logos.xyz/pt/4sic.png" group-title="PORTUGAL",SIC
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC-uzBKHDuEkzjn_9UGvVVE8/ts
+#EXTINF:-1 tvg-id="SIC" tvg-name="SIC ᴴᴰ" tvg-logo="http://top-logos.xyz/pt/4sic.png" group-title="PORTUGAL",SIC ᴴᴰ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC73ojkSjYBsH2KdUWPmOG7c/ts
+#EXTINF:-1 tvg-id="SICD" tvg-name="SIC ᶠʰᵈ" tvg-logo="http://top-logos.xyz/pt/4sic.png" group-title="PORTUGAL",SIC ᶠʰᵈ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMCwaWShgKlm2ZPwje7FPqPW4/ts
+#EXTINF:-1 tvg-id="TVI" tvg-name="TVI" tvg-logo="http://top-logos.xyz/pt/5tvi.png" group-title="PORTUGAL",TVI
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC-q8f0loFrIg4XetvhNvwEI/ts
+#EXTINF:-1 tvg-id="TVID" tvg-name="TVI ᴴᴰ" tvg-logo="http://top-logos.xyz/pt/5tvi.png" group-title="PORTUGAL",TVI ᴴᴰ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMCzoGxK1cZdOor6fIp-d2YFw/ts
+#EXTINF:-1 tvg-id="tvi.pt" tvg-name="TVI ᶠʰᵈ" tvg-logo="http://top-logos.xyz/pt/5tvi.png" group-title="PORTUGAL",TVI ᶠʰᵈ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC5U47FU2ieD5xt6Npz0I7tQ/ts
+#EXTINF:-1 tvg-id="cnnportugal.pt" tvg-name="CNN PORTUGAL" tvg-logo="http://top-logos.xyz/pt/cnnportugal.png" group-title="PORTUGAL",CNN PORTUGAL
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC1_CApKOVPhaEMwsy8bbpTk/ts
+#EXTINF:-1 tvg-id="CNN" tvg-name="CNN PORTUGAL ᴴᴰ" tvg-logo="http://top-logos.xyz/pt/cnnportugal.png" group-title="PORTUGAL",CNN PORTUGAL ᴴᴰ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC1MiG4dAGD0ebM0wChye2zI/ts
+#EXTINF:-1 tvg-id="cnnportugal.pt" tvg-name="CNN PORTUGAL ᶠʰᵈ" tvg-logo="http://top-logos.xyz/pt/cnnportugal.png" group-title="PORTUGAL",CNN PORTUGAL ᶠʰᵈ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC2UDaGrJ723nieAz1__rpz4/ts
+#EXTINF:-1 tvg-id="CMTV" tvg-name="CMTV ᴴᴰ" tvg-logo="http://top-logos.xyz/pt/cmtv.png" group-title="PORTUGAL",CMTV ᴴᴰ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC59S3VLm-mkTFF1GEoZQcQc/ts
+#EXTINF:-1 tvg-id="CMTV" tvg-name="CMTV ᶠʰᵈ" tvg-logo="http://top-logos.xyz/pt/cmtv.png" group-title="PORTUGAL",CMTV ᶠʰᵈ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC1_STW_tLBv9yQadmDZP2xI/ts
+#EXTINF:-1 tvg-id="NOW TV" tvg-name="NEWS NOW" tvg-logo="https://i.imgur.com/i8wWOtn.png" group-title="PORTUGAL",NEWS NOW
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC29KaAA6rlXeDB3gc4_LglY/ts
+#EXTINF:-1 tvg-id="sicnoticias.pt" tvg-name="SIC NOTICIAS" tvg-logo="http://top-logos.xyz/pt/6sicnoticias.png" group-title="PORTUGAL",SIC NOTICIAS
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC61cM1zcS2lhyI7Tolxulr8/ts
+#EXTINF:-1 tvg-id="sicnoticias.pt" tvg-name="SIC NOTICIAS ᴴᴰ" tvg-logo="http://top-logos.xyz/pt/6sicnoticias.png" group-title="PORTUGAL",SIC NOTICIAS ᴴᴰ
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMCy3A4mjQrbY722HgwcZZ2zQ/ts
+#EXTINF:-1 tvg-id="rtp3.pt" tvg-name="RTP 3" tvg-logo="http://top-logos.xyz/pt/3rtp.png" group-title="PORTUGAL",RTP 3
+http://techmage.live:80/play/PlzqlLcQnJMNLMOzjeJMC-CNMUL6Mgu0Be2TJia38N0/ts
